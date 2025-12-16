@@ -1446,3 +1446,503 @@ FROM [Users] AS [u]
 2025-12-16 15:15:52.630 +02:00 [INF] Executed action Template.Controllers.UsersController.GetAll (Template) in 1016.0487ms
 2025-12-16 15:15:52.632 +02:00 [INF] Executed endpoint 'Template.Controllers.UsersController.GetAll (Template)'
 2025-12-16 15:15:52.644 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/api/Users - 200 null application/json; charset=utf-8 1063.842ms
+2025-12-16 17:04:40.541 +02:00 [INF] Now listening on: https://localhost:7149
+2025-12-16 17:04:40.749 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-16 17:04:40.764 +02:00 [INF] Hosting environment: Development
+2025-12-16 17:04:40.777 +02:00 [INF] Content root path: C:\SilverNet_Exam\Template\SilverNet_Project
+2025-12-16 17:05:28.192 +02:00 [INF] Now listening on: https://localhost:7149
+2025-12-16 17:05:28.371 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-16 17:05:28.376 +02:00 [INF] Hosting environment: Development
+2025-12-16 17:05:28.379 +02:00 [INF] Content root path: C:\SilverNet_Exam\Template\SilverNet_Project
+2025-12-16 17:05:28.530 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/index.html - null null
+2025-12-16 17:05:28.847 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/index.html - 200 null text/html;charset=utf-8 318.3488ms
+2025-12-16 17:05:28.881 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-16 17:05:28.897 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 17.0434ms
+2025-12-16 17:05:28.916 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_vs/browserLink - null null
+2025-12-16 17:05:29.020 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_vs/browserLink - 200 null text/javascript; charset=UTF-8 104.6445ms
+2025-12-16 17:05:29.108 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - null null
+2025-12-16 17:05:29.128 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 19.8288ms
+2025-12-16 17:05:51.784 +02:00 [INF] Request starting HTTP/2 POST https://localhost:7149/api/Users - application/json 103
+2025-12-16 17:05:51.795 +02:00 [INF] Executing endpoint 'Template.Controllers.UsersController.Add (Template)'
+2025-12-16 17:05:51.826 +02:00 [INF] Route matched with {action = "Add", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult Add(Template.DTOs.UserDto) on controller Template.Controllers.UsersController (Template).
+2025-12-16 17:05:52.018 +02:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-12-16 17:05:52.044 +02:00 [INF] Executed action Template.Controllers.UsersController.Add (Template) in 212.5565ms
+2025-12-16 17:05:52.046 +02:00 [INF] Executed endpoint 'Template.Controllers.UsersController.Add (Template)'
+2025-12-16 17:05:52.048 +02:00 [INF] Request finished HTTP/2 POST https://localhost:7149/api/Users - 400 null application/problem+json; charset=utf-8 264.4392ms
+2025-12-16 17:06:29.470 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/api/Tenant - null null
+2025-12-16 17:06:29.477 +02:00 [INF] Executing endpoint 'Template.Controllers.TenantController.GetAll (Template)'
+2025-12-16 17:06:29.482 +02:00 [INF] Route matched with {action = "GetAll", controller = "Tenant"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult GetAll() on controller Template.Controllers.TenantController (Template).
+2025-12-16 17:06:29.491 +02:00 [INF] Get all Tenants
+2025-12-16 17:06:30.744 +02:00 [INF] Executed DbCommand (21ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[CreationDate], [t].[Email], [t].[Name], [t].[Phone], [u].[Id], [u].[CreationDate], [u].[Email], [u].[FirstName], [u].[LastName], [u].[Phone], [u].[TenantId]
+FROM [Tenants] AS [t]
+LEFT JOIN [Users] AS [u] ON [t].[Id] = [u].[TenantId]
+ORDER BY [t].[Id]
+2025-12-16 17:06:30.831 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Template.Models.Tenant, Template, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-16 17:06:30.842 +02:00 [INF] Executed action Template.Controllers.TenantController.GetAll (Template) in 1358.4638ms
+2025-12-16 17:06:30.846 +02:00 [INF] Executed endpoint 'Template.Controllers.TenantController.GetAll (Template)'
+2025-12-16 17:06:30.853 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/api/Tenant - 200 null application/json; charset=utf-8 1382.7336ms
+2025-12-16 17:13:19.483 +02:00 [INF] Now listening on: https://localhost:7149
+2025-12-16 17:13:19.729 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-16 17:13:19.742 +02:00 [INF] Hosting environment: Development
+2025-12-16 17:13:19.794 +02:00 [INF] Content root path: C:\SilverNet_Exam\Template\SilverNet_Project
+2025-12-16 17:13:19.974 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/index.html - null null
+2025-12-16 17:13:20.323 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/index.html - 200 null text/html;charset=utf-8 353.3564ms
+2025-12-16 17:13:20.424 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-16 17:13:20.424 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_vs/browserLink - null null
+2025-12-16 17:13:20.440 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 16.5796ms
+2025-12-16 17:13:20.496 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_vs/browserLink - 200 null text/javascript; charset=UTF-8 73.2347ms
+2025-12-16 17:13:20.664 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - null null
+2025-12-16 17:13:20.704 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 39.4554ms
+2025-12-16 17:13:39.932 +02:00 [INF] Now listening on: https://localhost:7149
+2025-12-16 17:13:40.068 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-16 17:13:40.071 +02:00 [INF] Hosting environment: Development
+2025-12-16 17:13:40.072 +02:00 [INF] Content root path: C:\SilverNet_Exam\Template\SilverNet_Project
+2025-12-16 17:13:40.504 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/index.html - null null
+2025-12-16 17:13:40.680 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/index.html - 200 null text/html;charset=utf-8 176.4947ms
+2025-12-16 17:13:40.710 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_vs/browserLink - null null
+2025-12-16 17:13:40.710 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-16 17:13:40.722 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 12.5769ms
+2025-12-16 17:13:40.747 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_vs/browserLink - 200 null text/javascript; charset=UTF-8 36.8687ms
+2025-12-16 17:13:40.785 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - null null
+2025-12-16 17:13:40.812 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 26.9402ms
+2025-12-16 17:13:47.360 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/api/Tenant/export - null null
+2025-12-16 17:13:47.377 +02:00 [INF] Executing endpoint 'Template.Controllers.TenantController.GetAll (Template)'
+2025-12-16 17:13:47.404 +02:00 [INF] Route matched with {action = "GetAll", controller = "Tenant"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult GetAll() on controller Template.Controllers.TenantController (Template).
+2025-12-16 17:13:48.171 +02:00 [INF] Export all Tenants to Excel
+2025-12-16 17:13:49.433 +02:00 [INF] Executed DbCommand (25ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[CreationDate], [t].[Email], [t].[Name], [t].[Phone], [u].[Id], [u].[CreationDate], [u].[Email], [u].[FirstName], [u].[LastName], [u].[Phone], [u].[TenantId]
+FROM [Tenants] AS [t]
+LEFT JOIN [Users] AS [u] ON [t].[Id] = [u].[TenantId]
+ORDER BY [t].[Id]
+2025-12-16 17:13:55.233 +02:00 [INF] Executing FileStreamResult, sending file with download name 'Tenants.xlsx' ...
+2025-12-16 17:13:55.246 +02:00 [INF] Executed action Template.Controllers.TenantController.GetAll (Template) in 7836.3882ms
+2025-12-16 17:13:55.248 +02:00 [INF] Executed endpoint 'Template.Controllers.TenantController.GetAll (Template)'
+2025-12-16 17:13:55.253 +02:00 [ERR] An unhandled exception has occurred while executing the request.
+System.ObjectDisposedException: Cannot access a closed Stream.
+   at System.IO.MemoryStream.Read(Byte[] buffer, Int32 offset, Int32 count)
+   at System.IO.MemoryStream.ReadAsync(Memory`1 buffer, CancellationToken cancellationToken)
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.StreamCopyOperationInternal.CopyToAsync(Stream source, Stream destination, Nullable`1 count, Int32 bufferSize, CancellationToken cancel)
+   at Microsoft.AspNetCore.Internal.FileResultHelper.WriteFileAsync(HttpContext context, Stream fileStream, RangeItemHeaderValue range, Int64 rangeLength)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.FileResultExecutorBase.WriteFileAsync(HttpContext context, Stream fileStream, RangeItemHeaderValue range, Int64 rangeLength)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.FileStreamResultExecutor.ExecuteAsync(ActionContext context, FileStreamResult result)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-16 17:13:55.301 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/api/Tenant/export - 500 null text/plain; charset=utf-8 7940.7471ms
+2025-12-16 17:15:32.810 +02:00 [INF] Now listening on: https://localhost:7149
+2025-12-16 17:15:32.899 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/index.html - null null
+2025-12-16 17:15:32.960 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-16 17:15:32.962 +02:00 [INF] Hosting environment: Development
+2025-12-16 17:15:32.975 +02:00 [INF] Content root path: C:\SilverNet_Exam\Template\SilverNet_Project
+2025-12-16 17:15:33.163 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/index.html - 200 null text/html;charset=utf-8 265.0912ms
+2025-12-16 17:15:33.209 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_vs/browserLink - null null
+2025-12-16 17:15:33.209 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-16 17:15:33.222 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 13.7741ms
+2025-12-16 17:15:33.255 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_vs/browserLink - 200 null text/javascript; charset=UTF-8 46.7657ms
+2025-12-16 17:15:33.320 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - null null
+2025-12-16 17:15:33.343 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 22.6944ms
+2025-12-16 17:15:37.994 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/api/Tenant/export - null null
+2025-12-16 17:15:38.004 +02:00 [INF] Executing endpoint 'Template.Controllers.TenantController.GetAll (Template)'
+2025-12-16 17:15:38.022 +02:00 [INF] Route matched with {action = "GetAll", controller = "Tenant"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult GetAll() on controller Template.Controllers.TenantController (Template).
+2025-12-16 17:15:38.127 +02:00 [INF] Export all Tenants to Excel
+2025-12-16 17:15:39.111 +02:00 [INF] Executed DbCommand (16ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[CreationDate], [t].[Email], [t].[Name], [t].[Phone], [u].[Id], [u].[CreationDate], [u].[Email], [u].[FirstName], [u].[LastName], [u].[Phone], [u].[TenantId]
+FROM [Tenants] AS [t]
+LEFT JOIN [Users] AS [u] ON [t].[Id] = [u].[TenantId]
+ORDER BY [t].[Id]
+2025-12-16 17:15:40.466 +02:00 [INF] Executing FileStreamResult, sending file with download name 'Tenants.xlsx' ...
+2025-12-16 17:15:40.475 +02:00 [INF] Executed action Template.Controllers.TenantController.GetAll (Template) in 2445.9573ms
+2025-12-16 17:15:40.478 +02:00 [INF] Executed endpoint 'Template.Controllers.TenantController.GetAll (Template)'
+2025-12-16 17:15:40.484 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/api/Tenant/export - 200 6588 application/vnd.openxmlformats-officedocument.spreadsheetml.sheet 2489.8033ms
+2025-12-16 17:17:20.412 +02:00 [INF] Now listening on: https://localhost:7149
+2025-12-16 17:17:20.530 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-16 17:17:20.533 +02:00 [INF] Hosting environment: Development
+2025-12-16 17:17:20.533 +02:00 [INF] Content root path: C:\SilverNet_Exam\Template\SilverNet_Project
+2025-12-16 17:17:20.969 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/index.html - null null
+2025-12-16 17:17:21.124 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/index.html - 200 null text/html;charset=utf-8 154.9765ms
+2025-12-16 17:17:21.174 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_vs/browserLink - null null
+2025-12-16 17:17:21.174 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-16 17:17:21.189 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 15.6323ms
+2025-12-16 17:17:21.240 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_vs/browserLink - 200 null text/javascript; charset=UTF-8 67.0095ms
+2025-12-16 17:17:21.322 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - null null
+2025-12-16 17:17:21.349 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 26.4653ms
+2025-12-16 17:17:30.544 +02:00 [INF] Now listening on: https://localhost:7149
+2025-12-16 17:17:30.677 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-16 17:17:30.679 +02:00 [INF] Hosting environment: Development
+2025-12-16 17:17:30.680 +02:00 [INF] Content root path: C:\SilverNet_Exam\Template\SilverNet_Project
+2025-12-16 17:17:31.111 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/index.html - null null
+2025-12-16 17:17:31.287 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/index.html - 200 null text/html;charset=utf-8 175.6433ms
+2025-12-16 17:17:31.327 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_vs/browserLink - null null
+2025-12-16 17:17:31.327 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-16 17:17:31.343 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 17.0637ms
+2025-12-16 17:17:31.376 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_vs/browserLink - 200 null text/javascript; charset=UTF-8 50.3003ms
+2025-12-16 17:17:31.429 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - null null
+2025-12-16 17:17:31.461 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 32.2919ms
+2025-12-16 17:17:46.725 +02:00 [INF] Now listening on: https://localhost:7149
+2025-12-16 17:17:46.854 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-16 17:17:46.856 +02:00 [INF] Hosting environment: Development
+2025-12-16 17:17:46.857 +02:00 [INF] Content root path: C:\SilverNet_Exam\Template\SilverNet_Project
+2025-12-16 17:17:47.343 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/index.html - null null
+2025-12-16 17:17:47.505 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/index.html - 200 null text/html;charset=utf-8 162.7806ms
+2025-12-16 17:17:47.554 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-16 17:17:47.554 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_vs/browserLink - null null
+2025-12-16 17:17:47.560 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 6.3314ms
+2025-12-16 17:17:47.590 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_vs/browserLink - 200 null text/javascript; charset=UTF-8 36.8042ms
+2025-12-16 17:17:47.625 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - null null
+2025-12-16 17:17:47.649 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 23.1577ms
+2025-12-16 17:17:51.125 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/api/Tenant/export - null null
+2025-12-16 17:17:51.135 +02:00 [INF] Executing endpoint 'Template.Controllers.TenantController.GetAll (Template)'
+2025-12-16 17:17:51.154 +02:00 [INF] Route matched with {action = "GetAll", controller = "Tenant"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult GetAll() on controller Template.Controllers.TenantController (Template).
+2025-12-16 17:17:51.254 +02:00 [INF] Export all Tenants to Excel
+2025-12-16 17:17:52.344 +02:00 [INF] Executed DbCommand (18ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[CreationDate], [t].[Email], [t].[Name], [t].[Phone], [u].[Id], [u].[CreationDate], [u].[Email], [u].[FirstName], [u].[LastName], [u].[Phone], [u].[TenantId]
+FROM [Tenants] AS [t]
+LEFT JOIN [Users] AS [u] ON [t].[Id] = [u].[TenantId]
+ORDER BY [t].[Id]
+2025-12-16 17:17:55.572 +02:00 [INF] Executing FileStreamResult, sending file with download name 'Tenants.xlsx' ...
+2025-12-16 17:17:55.581 +02:00 [INF] Executed action Template.Controllers.TenantController.GetAll (Template) in 4422.0548ms
+2025-12-16 17:17:55.583 +02:00 [INF] Executed endpoint 'Template.Controllers.TenantController.GetAll (Template)'
+2025-12-16 17:17:55.590 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/api/Tenant/export - 200 6597 application/vnd.openxmlformats-officedocument.spreadsheetml.sheet 4464.936ms
+2025-12-16 17:20:02.752 +02:00 [INF] Now listening on: https://localhost:7149
+2025-12-16 17:20:02.907 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-16 17:20:02.910 +02:00 [INF] Hosting environment: Development
+2025-12-16 17:20:02.911 +02:00 [INF] Content root path: C:\SilverNet_Exam\Template\SilverNet_Project
+2025-12-16 17:20:03.279 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/index.html - null null
+2025-12-16 17:20:03.475 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/index.html - 200 null text/html;charset=utf-8 195.2536ms
+2025-12-16 17:20:03.515 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-16 17:20:03.515 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_vs/browserLink - null null
+2025-12-16 17:20:03.527 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 12.9641ms
+2025-12-16 17:20:03.594 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_vs/browserLink - 200 null text/javascript; charset=UTF-8 80.1714ms
+2025-12-16 17:20:03.663 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - null null
+2025-12-16 17:20:03.687 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 23.8705ms
+2025-12-16 17:20:07.685 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/api/Tenant/json - null null
+2025-12-16 17:20:07.705 +02:00 [INF] Executing endpoint 'Template.Controllers.TenantController.GetAll_Json (Template)'
+2025-12-16 17:20:07.723 +02:00 [INF] Route matched with {action = "GetAll_Json", controller = "Tenant"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult GetAll_Json() on controller Template.Controllers.TenantController (Template).
+2025-12-16 17:20:07.813 +02:00 [INF] Export all Tenants to Excel
+2025-12-16 17:20:08.946 +02:00 [INF] Executed DbCommand (28ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[CreationDate], [t].[Email], [t].[Name], [t].[Phone], [u].[Id], [u].[CreationDate], [u].[Email], [u].[FirstName], [u].[LastName], [u].[Phone], [u].[TenantId]
+FROM [Tenants] AS [t]
+LEFT JOIN [Users] AS [u] ON [t].[Id] = [u].[TenantId]
+ORDER BY [t].[Id]
+2025-12-16 17:20:09.040 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Template.Models.Tenant, Template, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-16 17:20:09.060 +02:00 [INF] Executed action Template.Controllers.TenantController.GetAll_Json (Template) in 1330.3253ms
+2025-12-16 17:20:09.064 +02:00 [INF] Executed endpoint 'Template.Controllers.TenantController.GetAll_Json (Template)'
+2025-12-16 17:20:09.071 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/api/Tenant/json - 200 null application/json; charset=utf-8 1386.5697ms
+2025-12-16 17:29:14.714 +02:00 [INF] Now listening on: https://localhost:7149
+2025-12-16 17:29:14.837 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-16 17:29:14.839 +02:00 [INF] Hosting environment: Development
+2025-12-16 17:29:14.842 +02:00 [INF] Content root path: C:\SilverNet_Exam\Template\SilverNet_Project
+2025-12-16 17:29:15.322 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/index.html - null null
+2025-12-16 17:29:15.500 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/index.html - 200 null text/html;charset=utf-8 180.936ms
+2025-12-16 17:29:15.554 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_vs/browserLink - null null
+2025-12-16 17:29:15.554 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-16 17:29:15.567 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 13.4989ms
+2025-12-16 17:29:15.607 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_vs/browserLink - 200 null text/javascript; charset=UTF-8 53.5675ms
+2025-12-16 17:29:15.698 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - null null
+2025-12-16 17:29:15.720 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 22.0664ms
+2025-12-16 17:45:31.256 +02:00 [INF] User profile is available. Using 'C:\Users\shimo\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-16 17:45:31.320 +02:00 [INF] Creating key {e78640f8-1b82-4f23-ae1c-494a8b8268d1} with creation date 2025-12-16 15:45:31Z, activation date 2025-12-16 15:45:31Z, and expiration date 2026-03-16 15:45:31Z.
+2025-12-16 17:45:31.347 +02:00 [INF] Writing data to file 'C:\Users\shimo\AppData\Local\ASP.NET\DataProtection-Keys\key-e78640f8-1b82-4f23-ae1c-494a8b8268d1.xml'.
+2025-12-16 17:45:31.491 +02:00 [INF] Now listening on: https://localhost:7149
+2025-12-16 17:45:31.579 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-16 17:45:31.582 +02:00 [INF] Hosting environment: Development
+2025-12-16 17:45:31.583 +02:00 [INF] Content root path: C:\SilverNet_Exam\Template\SilverNet_Project
+2025-12-16 17:45:31.750 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/index.html - null null
+2025-12-16 17:45:31.910 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/index.html - 200 null text/html;charset=utf-8 161.1247ms
+2025-12-16 17:45:31.937 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-16 17:45:31.937 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_vs/browserLink - null null
+2025-12-16 17:45:31.945 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 9.0709ms
+2025-12-16 17:45:31.977 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_vs/browserLink - 200 null text/javascript; charset=UTF-8 41.3339ms
+2025-12-16 17:45:32.209 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - null null
+2025-12-16 17:45:32.225 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 15.631ms
+2025-12-16 17:45:42.795 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/api/Tenant/export - null null
+2025-12-16 17:45:42.864 +02:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-12-16 17:45:42.868 +02:00 [INF] AuthenticationScheme: Bearer was challenged.
+2025-12-16 17:45:42.869 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/api/Tenant/export - 401 0 null 74.6089ms
+2025-12-16 17:46:30.617 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/api/Tenant/json - null null
+2025-12-16 17:46:30.629 +02:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-12-16 17:46:30.632 +02:00 [INF] AuthenticationScheme: Bearer was challenged.
+2025-12-16 17:46:30.633 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/api/Tenant/json - 401 0 null 15.562ms
+2025-12-16 17:48:38.662 +02:00 [INF] User profile is available. Using 'C:\Users\shimo\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-16 17:48:38.828 +02:00 [INF] Now listening on: https://localhost:7149
+2025-12-16 17:48:39.047 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-16 17:48:39.049 +02:00 [INF] Hosting environment: Development
+2025-12-16 17:48:39.050 +02:00 [INF] Content root path: C:\SilverNet_Exam\Template\SilverNet_Project
+2025-12-16 17:48:39.309 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/index.html - null null
+2025-12-16 17:48:39.530 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/index.html - 200 null text/html;charset=utf-8 221.9293ms
+2025-12-16 17:48:39.550 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-16 17:48:39.550 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_vs/browserLink - null null
+2025-12-16 17:48:39.560 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 11.6616ms
+2025-12-16 17:48:39.601 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_vs/browserLink - 200 null text/javascript; charset=UTF-8 52.541ms
+2025-12-16 17:48:39.889 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - null null
+2025-12-16 17:48:39.923 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 33.6152ms
+2025-12-16 17:48:51.256 +02:00 [INF] User profile is available. Using 'C:\Users\shimo\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-16 17:48:51.411 +02:00 [INF] Now listening on: https://localhost:7149
+2025-12-16 17:48:51.502 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-16 17:48:51.504 +02:00 [INF] Hosting environment: Development
+2025-12-16 17:48:51.506 +02:00 [INF] Content root path: C:\SilverNet_Exam\Template\SilverNet_Project
+2025-12-16 17:48:51.680 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/index.html - null null
+2025-12-16 17:48:51.846 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/index.html - 200 null text/html;charset=utf-8 166.9947ms
+2025-12-16 17:48:51.873 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-16 17:48:51.882 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 9.2507ms
+2025-12-16 17:48:51.900 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_vs/browserLink - null null
+2025-12-16 17:48:51.942 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_vs/browserLink - 200 null text/javascript; charset=UTF-8 42.1436ms
+2025-12-16 17:48:52.120 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - null null
+2025-12-16 17:48:52.137 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 17.4015ms
+2025-12-16 17:48:58.114 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/api/Tenant/export - null null
+2025-12-16 17:48:58.142 +02:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-12-16 17:48:58.147 +02:00 [INF] AuthenticationScheme: Bearer was challenged.
+2025-12-16 17:48:58.148 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/api/Tenant/export - 401 0 null 33.5155ms
+2025-12-16 17:49:04.228 +02:00 [INF] Request starting HTTP/2 POST https://localhost:7149/api/Auth/login - null 0
+2025-12-16 17:49:04.241 +02:00 [INF] Executing endpoint 'AuthController.Login (Template)'
+2025-12-16 17:49:04.269 +02:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller AuthController (Template).
+2025-12-16 17:49:04.304 +02:00 [INF] Executed action AuthController.Login (Template) in 30.2737ms
+2025-12-16 17:49:04.307 +02:00 [INF] Executed endpoint 'AuthController.Login (Template)'
+2025-12-16 17:49:04.312 +02:00 [ERR] An unhandled exception has occurred while executing the request.
+System.ArgumentOutOfRangeException: IDX10720: Unable to create KeyedHashAlgorithm for algorithm 'http://www.w3.org/2001/04/xmldsig-more#hmac-sha256', the key size must be greater than: '256' bits, key has '144' bits. (Parameter 'keyBytes')
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.ValidateKeySize(Byte[] keyBytes, String algorithm, Int32 expectedNumberOfBytes)
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.CreateKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.CreateKeyedHashAlgorithm()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.CreateInstance()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.Allocate()
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.GetKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.Sign(Byte[] input)
+   at Microsoft.IdentityModel.JsonWebTokens.JwtTokenUtilities.CreateEncodedSignature(String input, SigningCredentials signingCredentials)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.CreateJwtSecurityTokenPrivate(String issuer, String audience, ClaimsIdentity subject, Nullable`1 notBefore, Nullable`1 expires, Nullable`1 issuedAt, SigningCredentials signingCredentials, EncryptingCredentials encryptingCredentials, IDictionary`2 claimCollection, String tokenType, IDictionary`2 additionalHeaderClaims, IDictionary`2 additionalInnerHeaderClaims)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.CreateToken(SecurityTokenDescriptor tokenDescriptor)
+   at AuthController.Login() in C:\SilverNet_Exam\Template\SilverNet_Project\Controllers\AuthController.cs:line 35
+   at lambda_method2(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-16 17:49:04.372 +02:00 [INF] Request finished HTTP/2 POST https://localhost:7149/api/Auth/login - 500 null text/plain; charset=utf-8 144.278ms
+2025-12-16 17:50:49.442 +02:00 [INF] User profile is available. Using 'C:\Users\shimo\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-16 17:50:49.641 +02:00 [INF] Now listening on: https://localhost:7149
+2025-12-16 17:50:49.731 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-16 17:50:49.733 +02:00 [INF] Hosting environment: Development
+2025-12-16 17:50:49.736 +02:00 [INF] Content root path: C:\SilverNet_Exam\Template\SilverNet_Project
+2025-12-16 17:50:50.090 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/index.html - null null
+2025-12-16 17:50:50.272 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/index.html - 200 null text/html;charset=utf-8 182.6792ms
+2025-12-16 17:50:50.300 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_vs/browserLink - null null
+2025-12-16 17:50:50.300 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-16 17:50:50.312 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 12.7507ms
+2025-12-16 17:50:50.334 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.7964ms
+2025-12-16 17:50:50.421 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - null null
+2025-12-16 17:50:50.441 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 19.5535ms
+2025-12-16 17:51:09.088 +02:00 [INF] User profile is available. Using 'C:\Users\shimo\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-16 17:51:09.309 +02:00 [INF] Now listening on: https://localhost:7149
+2025-12-16 17:51:09.508 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-16 17:51:09.510 +02:00 [INF] Hosting environment: Development
+2025-12-16 17:51:09.511 +02:00 [INF] Content root path: C:\SilverNet_Exam\Template\SilverNet_Project
+2025-12-16 17:51:09.696 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/index.html - null null
+2025-12-16 17:51:09.861 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/index.html - 200 null text/html;charset=utf-8 164.5961ms
+2025-12-16 17:51:09.891 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_vs/browserLink - null null
+2025-12-16 17:51:09.895 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-16 17:51:09.905 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 9.9096ms
+2025-12-16 17:51:09.934 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_vs/browserLink - 200 null text/javascript; charset=UTF-8 43.112ms
+2025-12-16 17:51:09.984 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - null null
+2025-12-16 17:51:10.006 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 22.2099ms
+2025-12-16 17:51:17.445 +02:00 [INF] Request starting HTTP/2 POST https://localhost:7149/api/Auth/login - null 0
+2025-12-16 17:51:17.469 +02:00 [INF] Executing endpoint 'AuthController.Login (Template)'
+2025-12-16 17:51:17.486 +02:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller AuthController (Template).
+2025-12-16 17:51:17.511 +02:00 [INF] Executed action AuthController.Login (Template) in 16.5359ms
+2025-12-16 17:51:17.513 +02:00 [INF] Executed endpoint 'AuthController.Login (Template)'
+2025-12-16 17:51:17.516 +02:00 [ERR] An unhandled exception has occurred while executing the request.
+System.ArgumentOutOfRangeException: IDX10720: Unable to create KeyedHashAlgorithm for algorithm 'http://www.w3.org/2001/04/xmldsig-more#hmac-sha256', the key size must be greater than: '256' bits, key has '144' bits. (Parameter 'keyBytes')
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.ValidateKeySize(Byte[] keyBytes, String algorithm, Int32 expectedNumberOfBytes)
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.CreateKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.CreateKeyedHashAlgorithm()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.CreateInstance()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.Allocate()
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.GetKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.Sign(Byte[] input)
+   at Microsoft.IdentityModel.JsonWebTokens.JwtTokenUtilities.CreateEncodedSignature(String input, SigningCredentials signingCredentials)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.CreateJwtSecurityTokenPrivate(String issuer, String audience, ClaimsIdentity subject, Nullable`1 notBefore, Nullable`1 expires, Nullable`1 issuedAt, SigningCredentials signingCredentials, EncryptingCredentials encryptingCredentials, IDictionary`2 claimCollection, String tokenType, IDictionary`2 additionalHeaderClaims, IDictionary`2 additionalInnerHeaderClaims)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.CreateToken(SecurityTokenDescriptor tokenDescriptor)
+   at AuthController.Login() in C:\SilverNet_Exam\Template\SilverNet_Project\Controllers\AuthController.cs:line 35
+   at lambda_method2(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-16 17:51:17.551 +02:00 [INF] Request finished HTTP/2 POST https://localhost:7149/api/Auth/login - 500 null text/plain; charset=utf-8 105.9246ms
+2025-12-16 17:52:23.640 +02:00 [INF] User profile is available. Using 'C:\Users\shimo\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-16 17:52:23.786 +02:00 [INF] Now listening on: https://localhost:7149
+2025-12-16 17:52:23.964 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-16 17:52:23.965 +02:00 [INF] Hosting environment: Development
+2025-12-16 17:52:23.966 +02:00 [INF] Content root path: C:\SilverNet_Exam\Template\SilverNet_Project
+2025-12-16 17:52:24.356 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/index.html - null null
+2025-12-16 17:52:24.508 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/index.html - 200 null text/html;charset=utf-8 151.5782ms
+2025-12-16 17:52:24.533 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_vs/browserLink - null null
+2025-12-16 17:52:24.533 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-16 17:52:24.545 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 13.031ms
+2025-12-16 17:52:24.569 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_vs/browserLink - 200 null text/javascript; charset=UTF-8 36.5673ms
+2025-12-16 17:52:24.632 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - null null
+2025-12-16 17:52:24.649 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 16.3103ms
+2025-12-16 17:52:31.942 +02:00 [INF] User profile is available. Using 'C:\Users\shimo\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-16 17:52:32.087 +02:00 [INF] Now listening on: https://localhost:7149
+2025-12-16 17:52:32.173 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-16 17:52:32.175 +02:00 [INF] Hosting environment: Development
+2025-12-16 17:52:32.176 +02:00 [INF] Content root path: C:\SilverNet_Exam\Template\SilverNet_Project
+2025-12-16 17:52:32.362 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/index.html - null null
+2025-12-16 17:52:32.523 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/index.html - 200 null text/html;charset=utf-8 161.2781ms
+2025-12-16 17:52:32.558 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-16 17:52:32.569 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 12.0273ms
+2025-12-16 17:52:32.581 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_vs/browserLink - null null
+2025-12-16 17:52:32.624 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_vs/browserLink - 200 null text/javascript; charset=UTF-8 42.6133ms
+2025-12-16 17:52:32.714 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - null null
+2025-12-16 17:52:32.727 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 13.0075ms
+2025-12-16 17:52:36.772 +02:00 [INF] Request starting HTTP/2 POST https://localhost:7149/api/Auth/login - null 0
+2025-12-16 17:52:36.799 +02:00 [INF] Executing endpoint 'AuthController.Login (Template)'
+2025-12-16 17:52:36.818 +02:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller AuthController (Template).
+2025-12-16 17:52:36.847 +02:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-12-16 17:52:36.858 +02:00 [INF] Executed action AuthController.Login (Template) in 34.8462ms
+2025-12-16 17:52:36.860 +02:00 [INF] Executed endpoint 'AuthController.Login (Template)'
+2025-12-16 17:52:36.860 +02:00 [INF] Request finished HTTP/2 POST https://localhost:7149/api/Auth/login - 200 null application/json; charset=utf-8 88.5029ms
+2025-12-16 17:52:49.110 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/api/Tenant/json - null null
+2025-12-16 17:52:49.128 +02:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-12-16 17:52:49.133 +02:00 [INF] AuthenticationScheme: Bearer was challenged.
+2025-12-16 17:52:49.136 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/api/Tenant/json - 401 0 null 25.9732ms
+2025-12-16 17:53:00.589 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/api/Tenant/json - null null
+2025-12-16 17:53:00.596 +02:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-12-16 17:53:00.599 +02:00 [INF] AuthenticationScheme: Bearer was challenged.
+2025-12-16 17:53:00.601 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/api/Tenant/json - 401 0 null 12.0914ms
+2025-12-16 17:53:39.039 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/api/Users - null null
+2025-12-16 17:53:39.044 +02:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-12-16 17:53:39.046 +02:00 [INF] AuthenticationScheme: Bearer was challenged.
+2025-12-16 17:53:39.047 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/api/Users - 401 0 null 8.3454ms
+2025-12-16 17:55:38.968 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/api/Tenant/json - null null
+2025-12-16 17:55:38.975 +02:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-12-16 17:55:38.977 +02:00 [INF] AuthenticationScheme: Bearer was challenged.
+2025-12-16 17:55:38.979 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/api/Tenant/json - 401 0 null 10.8902ms
+2025-12-16 17:56:05.636 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/api/Tenant/json - null null
+2025-12-16 17:56:05.684 +02:00 [INF] Executing endpoint 'Template.Controllers.TenantController.GetAll_Json (Template)'
+2025-12-16 17:56:05.688 +02:00 [INF] Route matched with {action = "GetAll_Json", controller = "Tenant"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult GetAll_Json() on controller Template.Controllers.TenantController (Template).
+2025-12-16 17:56:05.851 +02:00 [INF] Export all Tenants to Excel
+2025-12-16 17:56:07.048 +02:00 [INF] Executed DbCommand (21ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [t].[Id], [t].[CreationDate], [t].[Email], [t].[Name], [t].[Phone], [u].[Id], [u].[CreationDate], [u].[Email], [u].[FirstName], [u].[LastName], [u].[Phone], [u].[TenantId]
+FROM [Tenants] AS [t]
+LEFT JOIN [Users] AS [u] ON [t].[Id] = [u].[TenantId]
+ORDER BY [t].[Id]
+2025-12-16 17:56:07.127 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Template.Models.Tenant, Template, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-16 17:56:07.141 +02:00 [INF] Executed action Template.Controllers.TenantController.GetAll_Json (Template) in 1451.2224ms
+2025-12-16 17:56:07.145 +02:00 [INF] Executed endpoint 'Template.Controllers.TenantController.GetAll_Json (Template)'
+2025-12-16 17:56:07.152 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/api/Tenant/json - 200 null application/json; charset=utf-8 1515.4914ms
+2025-12-16 17:57:40.247 +02:00 [INF] User profile is available. Using 'C:\Users\shimo\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-16 17:57:40.413 +02:00 [INF] Now listening on: https://localhost:7149
+2025-12-16 17:57:40.631 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-16 17:57:40.633 +02:00 [INF] Hosting environment: Development
+2025-12-16 17:57:40.634 +02:00 [INF] Content root path: C:\SilverNet_Exam\Template\SilverNet_Project
+2025-12-16 17:57:40.634 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/index.html - null null
+2025-12-16 17:57:40.806 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/index.html - 200 null text/html;charset=utf-8 173.4923ms
+2025-12-16 17:57:40.929 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-16 17:57:40.929 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_vs/browserLink - null null
+2025-12-16 17:57:40.936 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 6.504ms
+2025-12-16 17:57:40.962 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_vs/browserLink - 200 null text/javascript; charset=UTF-8 32.9791ms
+2025-12-16 17:57:41.015 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - null null
+2025-12-16 17:57:41.039 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 23.6929ms
+2025-12-16 17:57:47.659 +02:00 [INF] Request starting HTTP/2 POST https://localhost:7149/api/Auth/login - null 0
+2025-12-16 17:57:47.685 +02:00 [INF] Executing endpoint 'AuthController.Login (Template)'
+2025-12-16 17:57:47.704 +02:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller AuthController (Template).
+2025-12-16 17:57:47.730 +02:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-12-16 17:57:47.740 +02:00 [INF] Executed action AuthController.Login (Template) in 30.6937ms
+2025-12-16 17:57:47.742 +02:00 [INF] Executed endpoint 'AuthController.Login (Template)'
+2025-12-16 17:57:47.742 +02:00 [INF] Request finished HTTP/2 POST https://localhost:7149/api/Auth/login - 200 null application/json; charset=utf-8 83.0191ms
+2025-12-16 17:58:11.381 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/api/Tenant/json - null null
+2025-12-16 17:58:11.393 +02:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-12-16 17:58:11.398 +02:00 [INF] AuthenticationScheme: Bearer was challenged.
+2025-12-16 17:58:11.399 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/api/Tenant/json - 401 0 null 18.2217ms
+2025-12-16 17:58:35.972 +02:00 [INF] User profile is available. Using 'C:\Users\shimo\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-16 17:58:36.125 +02:00 [INF] Now listening on: https://localhost:7149
+2025-12-16 17:58:36.306 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-16 17:58:36.309 +02:00 [INF] Hosting environment: Development
+2025-12-16 17:58:36.310 +02:00 [INF] Content root path: C:\SilverNet_Exam\Template\SilverNet_Project
+2025-12-16 17:58:36.659 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/index.html - null null
+2025-12-16 17:58:36.830 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/index.html - 200 null text/html;charset=utf-8 170.5323ms
+2025-12-16 17:58:36.925 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-16 17:58:36.925 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_vs/browserLink - null null
+2025-12-16 17:58:36.936 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 11.9356ms
+2025-12-16 17:58:36.970 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_vs/browserLink - 200 null text/javascript; charset=UTF-8 45.5494ms
+2025-12-16 17:58:37.023 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - null null
+2025-12-16 17:58:37.046 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 22.6ms
+2025-12-16 18:00:11.596 +02:00 [INF] User profile is available. Using 'C:\Users\shimo\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-16 18:00:11.782 +02:00 [INF] Now listening on: https://localhost:7149
+2025-12-16 18:00:11.974 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-16 18:00:11.976 +02:00 [INF] Hosting environment: Development
+2025-12-16 18:00:11.978 +02:00 [INF] Content root path: C:\SilverNet_Exam\Template\SilverNet_Project
+2025-12-16 18:00:12.233 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/index.html - null null
+2025-12-16 18:00:12.425 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/index.html - 200 null text/html;charset=utf-8 193.6071ms
+2025-12-16 18:00:12.463 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-16 18:00:12.463 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/_vs/browserLink - null null
+2025-12-16 18:00:12.477 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_framework/aspnetcore-browser-refresh.js - 200 16501 application/javascript; charset=utf-8 13.6639ms
+2025-12-16 18:00:12.510 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/_vs/browserLink - 200 null text/javascript; charset=UTF-8 47.5153ms
+2025-12-16 18:00:12.585 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - null null
+2025-12-16 18:00:12.610 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 25.6101ms
+2025-12-16 18:00:16.583 +02:00 [INF] Request starting HTTP/2 POST https://localhost:7149/api/Auth/login - null 0
+2025-12-16 18:00:16.608 +02:00 [INF] Executing endpoint 'AuthController.Login (Template)'
+2025-12-16 18:00:16.626 +02:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller AuthController (Template).
+2025-12-16 18:00:16.655 +02:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-12-16 18:00:16.666 +02:00 [INF] Executed action AuthController.Login (Template) in 33.7976ms
+2025-12-16 18:00:16.668 +02:00 [INF] Executed endpoint 'AuthController.Login (Template)'
+2025-12-16 18:00:16.669 +02:00 [INF] Request finished HTTP/2 POST https://localhost:7149/api/Auth/login - 200 null application/json; charset=utf-8 86.0104ms
+2025-12-16 18:00:40.626 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7149/api/Users - null null
+2025-12-16 18:00:40.667 +02:00 [INF] Executing endpoint 'Template.Controllers.UsersController.GetAll (Template)'
+2025-12-16 18:00:40.669 +02:00 [INF] Route matched with {action = "GetAll", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult GetAll() on controller Template.Controllers.UsersController (Template).
+2025-12-16 18:00:40.759 +02:00 [INF] Get all Users
+2025-12-16 18:00:41.627 +02:00 [INF] Executed DbCommand (26ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[Id], [u].[CreationDate], [u].[Email], [u].[FirstName], [u].[LastName], [u].[Phone], [u].[TenantId]
+FROM [Users] AS [u]
+2025-12-16 18:00:41.688 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Template.Models.User, Template, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-16 18:00:41.700 +02:00 [INF] Executed action Template.Controllers.UsersController.GetAll (Template) in 1028.6752ms
+2025-12-16 18:00:41.703 +02:00 [INF] Executed endpoint 'Template.Controllers.UsersController.GetAll (Template)'
+2025-12-16 18:00:41.712 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7149/api/Users - 200 null application/json; charset=utf-8 1085.7716ms

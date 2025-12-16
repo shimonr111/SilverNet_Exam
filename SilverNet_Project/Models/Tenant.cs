@@ -28,13 +28,11 @@ namespace Template.Models
 
         public void SetPhone(string phone)
         {
-            //if (!phone.StartsWith("05")) throw new Exception("Wrong phone pattern");
             Phone = phone;
         }
 
         public void SetEmail(string email)
         {
-            //if (!email.Contains("@")) throw new Exception("Wrong email pattern");
             Email = email;
         }
 

@@ -1,4 +1,6 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using DocumentFormat.OpenXml.Office2010.Excel;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using Template.DTOs;
 using Template.Models;
 using Template.Repositories.Interfaces;
@@ -26,60 +28,105 @@ namespace Template.Controllers
 
         // ------------ Get all Users ----------------
         // GET: api/Users
+        [Authorize]
         [HttpGet]
         public ActionResult GetAll()
         {
             _logger.LogInformation("Get all Users");
-            IEnumerable<User> list = _UserRepository.GetAll();
-            if (list == null)
+            try
             {
-                return NotFound("List not found");
+                IEnumerable<User> list = _UserRepository.GetAll();
+                if (list == null)
+                {
+                    return NotFound("List not found");
+                }
+                return Ok(list);
             }
-            return Ok(list);
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Error getting users");
+                return StatusCode(500, "Internal server error");
+            }
         }
 
         // ------------ Get specific User ----------------
         // GET: api/Users/{id}
+        [Authorize]
         [HttpGet("{id}")]
         public ActionResult GetById(int id)
         {
             _logger.LogInformation("Get User with id={id}", id);
-            User user = _UserRepository.GetById(id);
-            if (user == null)
+            try
             {
-                return NotFound($"Id {id} not found");
+                User user = _UserRepository.GetById(id);
+                if (user == null)
+                {
+                    return NotFound($"Id {id} not found");
+                }
+                return Ok(user);
             }
-            return Ok(user);
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Error getting user with id {Id}", id);
+                return StatusCode(500, "Internal server error");
+            }
         }
 
         // ------------ Add User ----------------
         // POST: api/Users
+        [Authorize]
         [HttpPost]
         public ActionResult Add(UserDto user)
         {
             _logger.LogInformation("Add new User. First Name={FirstName}, Last Name={LastName}", user.FirstName, user.LastName);
-            User User = _UserRepository.Add(user);
-            return Created();
+            try
+            {
+                User User = _UserRepository.Add(user);
+                return Created();
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Error adding new user");
+                return StatusCode(500, "Internal server error");
+            }
         }
 
         // ------------ Update User ------------
         // route: "api/Users
+        [Authorize]
         [HttpPut]
         public ActionResult UpdateUser(int id, UserDto user)
         {
             _logger.LogInformation("Update User with id: {id}", id);
-            if (!_UserRepository.Update(id, user)) return NotFound();
-            return Ok("User updated");
+            try
+            {
+                if (!_UserRepository.Update(id, user)) return NotFound();
+                return Ok("User updated");
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Error updating user with id {Id}", id);
+                return StatusCode(500, "Internal server error");
+            }
         }
 
         // ------------ Delete User ------------
         // route: "api/Users
+        [Authorize]
         [HttpDelete()]
         public ActionResult DeleteUser(int id)
         {
             _logger.LogInformation("Delete User with id: {id}", id);
-            if (!_UserRepository.Delete(id)) return NotFound();
-            return Ok("User updated");
+            try
+            {
+                if(!_UserRepository.Delete(id)) return NotFound();
+                return Ok("User updated");
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Error deleting user with id {Id}", id);
+                return StatusCode(500, "Internal server error");
+            }
         }
     }
 }
